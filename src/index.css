@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.input-pill {
+  @apply rounded-full px-4 py-3 border border-gray-200;
+}
+
+/* hide scrollbar for horizontal lists */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* subtle drop shadow like figma */
+.drop-shadow-2xl {
+  filter: drop-shadow(0 10px 18px rgba(0,0,0,0.35));
+}
+
+.page-warm-gradient {
+  background: linear-gradient(180deg, #fffaf6 0%, #fbf6f0 40%, #ffffff 100%);
+}
